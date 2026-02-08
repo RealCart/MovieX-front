@@ -1,0 +1,445 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:1:1-17:12
+INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:1:1-17:12
+INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:1:1-17:12
+INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:1:1-17:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/bexultan/.gradle/caches/8.9/transforms/31e619f3f79d801fde529d33df0d9071/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/bexultan/.gradle/caches/8.9/transforms/3adcecb1f721f2a3cacfa8006b27038b/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/832a642b034fd06cedaee99e1437a88b/transformed/coil-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/72b2ccfa13de42ad485fd7511dadfb32/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/377c356c1cc73f8c39f7e52223fab82f/transformed/coil-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/8f7f9312a083db3da3130d731c5d5092/transformed/coil-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/bexultan/.gradle/caches/8.9/transforms/6cf5fcf55278ee90dda2531b2d693e8a/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/bexultan/.gradle/caches/8.9/transforms/0680b9c1a4e9d908a1852398aa989f19/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/bc1b44d5424015eeec4475fa2cbc0a62/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/82334265c37cf86e920d3b2361c4111c/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/bexultan/.gradle/caches/8.9/transforms/9ebbd0edb911d6f8329ae4ce234dfed2/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/cf1926124ebe11644256708da178d4a2/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/5c18c595c62d6eac7c4e438367648606/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/65e73547205bfdf3acbaf9671eea9cf7/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/8650daec6b7222b0e2cdb07198022e75/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/bexultan/.gradle/caches/8.9/transforms/d1fa371a243fa1f408f76c3ecce61e01/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/bexultan/.gradle/caches/8.9/transforms/ad525e3a65ad31ea4ba8718f562b85a9/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/d484b65969f5e31dfd7040bafd4fe4e2/transformed/navigation-common-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/a3287242d1bde35cfb93bb8ca08226ff/transformed/navigation-runtime-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/3264ea4a74db0ee461936a59b3e31c9b/transformed/navigation-common-ktx-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/22a92031440ef19f8a67b7575956052d/transformed/navigation-runtime-ktx-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/424a5c6ee05b2b09a2f657a6388c0615/transformed/navigation-compose-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/d77620e2883f84ff38b0e356371fe691/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:hilt-android:2.52] /Users/bexultan/.gradle/caches/8.9/transforms/153483cfc7da014e9a140af560f6eb7b/transformed/hilt-android-2.52/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/bexultan/.gradle/caches/8.9/transforms/2b32bb060c9043b99a99ba5213ae75c4/transformed/fragment-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.material:material-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/93168bc5952553538ecaddf55c818969/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/8eca51eec8b33b5682e4187e5102e0d7/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/746acba1c261ee61e86852b73048226b/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/6f2d1648dfd3b83e404f8d91ffcdd9c4/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/7fc3e3a251c19d6bdec9f81ae3d20853/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/07daf7b21879a1679627b8189e786395/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/652b309da0de12c2caf948397b897340/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/6a73ba2364c85ad006d40a03623df317/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/ae138f228609a572260ee88922992c2d/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/929ac819f6d41aa1a46447fca5801882/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/34508a0cf2b0da683b0054ef7d9a0f60/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/fa0a8e7c8d2e926792222b7422288aac/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/90e46235ee071a0d70e9d66ad03aece2/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/1d1ddf8ac2939049c69f352497776ae8/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/bexultan/.gradle/caches/8.9/transforms/604ed7e9ff6f4bf8c9f870655aeb7bdb/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/bexultan/.gradle/caches/8.9/transforms/cef16f6a2d7703323de51ef274ba8e77/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/15249f7b1ac03e240e787675c689cc43/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/36cfae58483467f5ed942aec99e37802/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/88e369b68d08f59d5db12f45b2d19508/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/ea7c41b784cee5e6120e37aa8988cf71/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/061bb0bce7e6bba4eaaa34bf0d0a89f4/transformed/lifecycle-livedata-core-ktx-2.8.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/3cf698ab9eee60b3b1cc829253ecbc1e/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/eb78d135627591fa8c3d0795bcace6dc/transformed/lifecycle-livedata-2.8.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/1323dff94c22e8332c9fbf2873732e35/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/53ccbebf127af22f50de0cc8cc410768/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/6d25b69539db255823ecc48f6e184053/transformed/lifecycle-viewmodel-2.8.6/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/c2cb0f3514dc5845d497b62173a926b8/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/7f52b8a373eada286b620329d9de7916/transformed/lifecycle-livedata-core-2.8.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/150c86ce568879b289b4a572e5d157f2/transformed/lifecycle-viewmodel-ktx-2.8.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/15d707154cb6749389c5cad94ddbe4ff/transformed/lifecycle-viewmodel-savedstate-2.8.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/7b76746cd7973e01b3cc57b550f0be1f/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/bexultan/.gradle/caches/8.9/transforms/0dd2569dc74cc4bac5a05f3d5250cf4e/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/6299121f10513a91710562fab7f785c6/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/01c98aaf71110745064e46ab94fc9bbb/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/bexultan/.gradle/caches/8.9/transforms/2a8f5dd124075eef4a635baaa259a714/transformed/activity-ktx-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/bexultan/.gradle/caches/8.9/transforms/2b6c0d3750013331b0c1380b25f3265d/transformed/activity-compose-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.3] /Users/bexultan/.gradle/caches/8.9/transforms/9719bf33aee317f867167767669cb846/transformed/activity-1.9.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/7625f5ed90a6254055824254f5cf478e/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/1d289fa79512cc5ada8a6350d568c702/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/9c83d94a83753a48aa0718fa40bf54fe/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/295818634cb64e3c0de665e01d50eab4/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/bexultan/.gradle/caches/8.9/transforms/a28f57b39b9d749731cb0df10abe3c31/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/ef705fa1e14339a68d84867e2b3d9919/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/774ba6e71c6ecef92978315c037cc543/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/3204a49e06f30158fb29c8e59d6557c3/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/6a0f8439116c58097344c8b69f5e2cf6/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/3092bcdad643efe2a570771520480552/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/5e04104f5fb90ce1c01e99169bf23079/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/7a67a3789d31f6971d6b8f48f315bf3a/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/bexultan/.gradle/caches/8.9/transforms/d9a8ce81d2e361f0bf9be8344a3adde1/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/c9b86f83aab2c1ffe931800e74b084a5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/99c99af7b555c172458f3d7780f8d7e9/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/0f1048aa84abbecfb4e2a1d643602824/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/f43c4aff34353a47d0ac413ab8e9d464/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/ec234466249e20871700e651dedb9c19/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/6e441fdd00daa7972d3606cdd5669856/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/99a0ceae145c05c6d340efb7505892b9/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/a4f59f4bc29740399b252d54b0cf36c8/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/34ccf3cd506a26fe3623f7612ff06e42/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/bexultan/.gradle/caches/8.9/transforms/cf530acc76df894f51205ae66a607902/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/bexultan/.gradle/caches/8.9/transforms/ba31780ff8146adb307ade372fcc11fb/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.52] /Users/bexultan/.gradle/caches/8.9/transforms/2a2d4eba293f5b4b3c0cb0f1686f7ef5/transformed/dagger-lint-aar-2.52/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:2:3-65
+	android:name
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:2:20-62
+application
+ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:3:3-16:17
+INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:3:3-16:17
+MERGED from [com.google.android.material:material:1.12.0] /Users/bexultan/.gradle/caches/8.9/transforms/31e619f3f79d801fde529d33df0d9071/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/bexultan/.gradle/caches/8.9/transforms/31e619f3f79d801fde529d33df0d9071/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/bexultan/.gradle/caches/8.9/transforms/3adcecb1f721f2a3cacfa8006b27038b/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/bexultan/.gradle/caches/8.9/transforms/3adcecb1f721f2a3cacfa8006b27038b/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/1d1ddf8ac2939049c69f352497776ae8/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/1d1ddf8ac2939049c69f352497776ae8/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/ea7c41b784cee5e6120e37aa8988cf71/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/ea7c41b784cee5e6120e37aa8988cf71/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/c9b86f83aab2c1ffe931800e74b084a5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/c9b86f83aab2c1ffe931800e74b084a5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/ec234466249e20871700e651dedb9c19/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/ec234466249e20871700e651dedb9c19/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:8:5-31
+	android:label
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:7:5-33
+	android:allowBackup
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:6:5-31
+	android:theme
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:9:5-45
+	android:usesCleartextTraffic
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:5:7-42
+	android:name
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:4:5-35
+activity#com.example.moviesearch.MainActivity
+ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:10:5-15:16
+	android:exported
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:10:44-67
+	android:name
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:10:15-43
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:11:7-14:23
+action#android.intent.action.MAIN
+ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:12:9-61
+	android:name
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:12:17-58
+category#android.intent.category.LAUNCHER
+ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:13:9-69
+	android:name
+		ADDED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml:13:19-66
+uses-sdk
+INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml
+INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] /Users/bexultan/.gradle/caches/8.9/transforms/31e619f3f79d801fde529d33df0d9071/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/bexultan/.gradle/caches/8.9/transforms/31e619f3f79d801fde529d33df0d9071/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/bexultan/.gradle/caches/8.9/transforms/3adcecb1f721f2a3cacfa8006b27038b/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/bexultan/.gradle/caches/8.9/transforms/3adcecb1f721f2a3cacfa8006b27038b/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/832a642b034fd06cedaee99e1437a88b/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/832a642b034fd06cedaee99e1437a88b/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/72b2ccfa13de42ad485fd7511dadfb32/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/72b2ccfa13de42ad485fd7511dadfb32/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/377c356c1cc73f8c39f7e52223fab82f/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/377c356c1cc73f8c39f7e52223fab82f/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/8f7f9312a083db3da3130d731c5d5092/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/bexultan/.gradle/caches/8.9/transforms/8f7f9312a083db3da3130d731c5d5092/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/bexultan/.gradle/caches/8.9/transforms/6cf5fcf55278ee90dda2531b2d693e8a/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/bexultan/.gradle/caches/8.9/transforms/6cf5fcf55278ee90dda2531b2d693e8a/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/bexultan/.gradle/caches/8.9/transforms/0680b9c1a4e9d908a1852398aa989f19/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/bexultan/.gradle/caches/8.9/transforms/0680b9c1a4e9d908a1852398aa989f19/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/bc1b44d5424015eeec4475fa2cbc0a62/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/bc1b44d5424015eeec4475fa2cbc0a62/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/82334265c37cf86e920d3b2361c4111c/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/82334265c37cf86e920d3b2361c4111c/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /Users/bexultan/.gradle/caches/8.9/transforms/9ebbd0edb911d6f8329ae4ce234dfed2/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/bexultan/.gradle/caches/8.9/transforms/9ebbd0edb911d6f8329ae4ce234dfed2/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/cf1926124ebe11644256708da178d4a2/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/cf1926124ebe11644256708da178d4a2/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/5c18c595c62d6eac7c4e438367648606/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/5c18c595c62d6eac7c4e438367648606/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/65e73547205bfdf3acbaf9671eea9cf7/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/65e73547205bfdf3acbaf9671eea9cf7/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/8650daec6b7222b0e2cdb07198022e75/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/8650daec6b7222b0e2cdb07198022e75/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/bexultan/.gradle/caches/8.9/transforms/d1fa371a243fa1f408f76c3ecce61e01/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/bexultan/.gradle/caches/8.9/transforms/d1fa371a243fa1f408f76c3ecce61e01/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/bexultan/.gradle/caches/8.9/transforms/ad525e3a65ad31ea4ba8718f562b85a9/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/bexultan/.gradle/caches/8.9/transforms/ad525e3a65ad31ea4ba8718f562b85a9/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/d484b65969f5e31dfd7040bafd4fe4e2/transformed/navigation-common-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/d484b65969f5e31dfd7040bafd4fe4e2/transformed/navigation-common-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/a3287242d1bde35cfb93bb8ca08226ff/transformed/navigation-runtime-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/a3287242d1bde35cfb93bb8ca08226ff/transformed/navigation-runtime-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/3264ea4a74db0ee461936a59b3e31c9b/transformed/navigation-common-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/3264ea4a74db0ee461936a59b3e31c9b/transformed/navigation-common-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/22a92031440ef19f8a67b7575956052d/transformed/navigation-runtime-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/22a92031440ef19f8a67b7575956052d/transformed/navigation-runtime-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/424a5c6ee05b2b09a2f657a6388c0615/transformed/navigation-compose-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.3] /Users/bexultan/.gradle/caches/8.9/transforms/424a5c6ee05b2b09a2f657a6388c0615/transformed/navigation-compose-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/d77620e2883f84ff38b0e356371fe691/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/d77620e2883f84ff38b0e356371fe691/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:hilt-android:2.52] /Users/bexultan/.gradle/caches/8.9/transforms/153483cfc7da014e9a140af560f6eb7b/transformed/hilt-android-2.52/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.52] /Users/bexultan/.gradle/caches/8.9/transforms/153483cfc7da014e9a140af560f6eb7b/transformed/hilt-android-2.52/AndroidManifest.xml:18:3-42
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/bexultan/.gradle/caches/8.9/transforms/2b32bb060c9043b99a99ba5213ae75c4/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/bexultan/.gradle/caches/8.9/transforms/2b32bb060c9043b99a99ba5213ae75c4/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.material:material-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/93168bc5952553538ecaddf55c818969/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/93168bc5952553538ecaddf55c818969/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/8eca51eec8b33b5682e4187e5102e0d7/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/8eca51eec8b33b5682e4187e5102e0d7/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/746acba1c261ee61e86852b73048226b/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/746acba1c261ee61e86852b73048226b/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/6f2d1648dfd3b83e404f8d91ffcdd9c4/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/6f2d1648dfd3b83e404f8d91ffcdd9c4/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/7fc3e3a251c19d6bdec9f81ae3d20853/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/7fc3e3a251c19d6bdec9f81ae3d20853/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/07daf7b21879a1679627b8189e786395/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/07daf7b21879a1679627b8189e786395/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/652b309da0de12c2caf948397b897340/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/652b309da0de12c2caf948397b897340/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/6a73ba2364c85ad006d40a03623df317/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/6a73ba2364c85ad006d40a03623df317/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/ae138f228609a572260ee88922992c2d/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/ae138f228609a572260ee88922992c2d/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/929ac819f6d41aa1a46447fca5801882/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/929ac819f6d41aa1a46447fca5801882/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/34508a0cf2b0da683b0054ef7d9a0f60/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/34508a0cf2b0da683b0054ef7d9a0f60/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/fa0a8e7c8d2e926792222b7422288aac/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/fa0a8e7c8d2e926792222b7422288aac/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/90e46235ee071a0d70e9d66ad03aece2/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/90e46235ee071a0d70e9d66ad03aece2/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/1d1ddf8ac2939049c69f352497776ae8/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/1d1ddf8ac2939049c69f352497776ae8/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/bexultan/.gradle/caches/8.9/transforms/604ed7e9ff6f4bf8c9f870655aeb7bdb/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/bexultan/.gradle/caches/8.9/transforms/604ed7e9ff6f4bf8c9f870655aeb7bdb/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/bexultan/.gradle/caches/8.9/transforms/cef16f6a2d7703323de51ef274ba8e77/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/bexultan/.gradle/caches/8.9/transforms/cef16f6a2d7703323de51ef274ba8e77/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/15249f7b1ac03e240e787675c689cc43/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/15249f7b1ac03e240e787675c689cc43/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/36cfae58483467f5ed942aec99e37802/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/36cfae58483467f5ed942aec99e37802/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/88e369b68d08f59d5db12f45b2d19508/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/88e369b68d08f59d5db12f45b2d19508/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/ea7c41b784cee5e6120e37aa8988cf71/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/ea7c41b784cee5e6120e37aa8988cf71/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/061bb0bce7e6bba4eaaa34bf0d0a89f4/transformed/lifecycle-livedata-core-ktx-2.8.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/061bb0bce7e6bba4eaaa34bf0d0a89f4/transformed/lifecycle-livedata-core-ktx-2.8.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/3cf698ab9eee60b3b1cc829253ecbc1e/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/3cf698ab9eee60b3b1cc829253ecbc1e/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/eb78d135627591fa8c3d0795bcace6dc/transformed/lifecycle-livedata-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/eb78d135627591fa8c3d0795bcace6dc/transformed/lifecycle-livedata-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/1323dff94c22e8332c9fbf2873732e35/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/1323dff94c22e8332c9fbf2873732e35/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/53ccbebf127af22f50de0cc8cc410768/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/53ccbebf127af22f50de0cc8cc410768/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/6d25b69539db255823ecc48f6e184053/transformed/lifecycle-viewmodel-2.8.6/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/6d25b69539db255823ecc48f6e184053/transformed/lifecycle-viewmodel-2.8.6/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/c2cb0f3514dc5845d497b62173a926b8/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/c2cb0f3514dc5845d497b62173a926b8/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/7f52b8a373eada286b620329d9de7916/transformed/lifecycle-livedata-core-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/7f52b8a373eada286b620329d9de7916/transformed/lifecycle-livedata-core-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/150c86ce568879b289b4a572e5d157f2/transformed/lifecycle-viewmodel-ktx-2.8.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/150c86ce568879b289b4a572e5d157f2/transformed/lifecycle-viewmodel-ktx-2.8.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/15d707154cb6749389c5cad94ddbe4ff/transformed/lifecycle-viewmodel-savedstate-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/15d707154cb6749389c5cad94ddbe4ff/transformed/lifecycle-viewmodel-savedstate-2.8.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/7b76746cd7973e01b3cc57b550f0be1f/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/7b76746cd7973e01b3cc57b550f0be1f/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/bexultan/.gradle/caches/8.9/transforms/0dd2569dc74cc4bac5a05f3d5250cf4e/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/bexultan/.gradle/caches/8.9/transforms/0dd2569dc74cc4bac5a05f3d5250cf4e/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/6299121f10513a91710562fab7f785c6/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/6299121f10513a91710562fab7f785c6/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/01c98aaf71110745064e46ab94fc9bbb/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/01c98aaf71110745064e46ab94fc9bbb/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/bexultan/.gradle/caches/8.9/transforms/2a8f5dd124075eef4a635baaa259a714/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/bexultan/.gradle/caches/8.9/transforms/2a8f5dd124075eef4a635baaa259a714/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/bexultan/.gradle/caches/8.9/transforms/2b6c0d3750013331b0c1380b25f3265d/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/bexultan/.gradle/caches/8.9/transforms/2b6c0d3750013331b0c1380b25f3265d/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.3] /Users/bexultan/.gradle/caches/8.9/transforms/9719bf33aee317f867167767669cb846/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] /Users/bexultan/.gradle/caches/8.9/transforms/9719bf33aee317f867167767669cb846/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/7625f5ed90a6254055824254f5cf478e/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/7625f5ed90a6254055824254f5cf478e/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/1d289fa79512cc5ada8a6350d568c702/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/1d289fa79512cc5ada8a6350d568c702/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/9c83d94a83753a48aa0718fa40bf54fe/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/bexultan/.gradle/caches/8.9/transforms/9c83d94a83753a48aa0718fa40bf54fe/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/295818634cb64e3c0de665e01d50eab4/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/295818634cb64e3c0de665e01d50eab4/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/bexultan/.gradle/caches/8.9/transforms/a28f57b39b9d749731cb0df10abe3c31/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/bexultan/.gradle/caches/8.9/transforms/a28f57b39b9d749731cb0df10abe3c31/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/ef705fa1e14339a68d84867e2b3d9919/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/ef705fa1e14339a68d84867e2b3d9919/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/774ba6e71c6ecef92978315c037cc543/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/774ba6e71c6ecef92978315c037cc543/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/3204a49e06f30158fb29c8e59d6557c3/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/3204a49e06f30158fb29c8e59d6557c3/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/6a0f8439116c58097344c8b69f5e2cf6/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/6a0f8439116c58097344c8b69f5e2cf6/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/3092bcdad643efe2a570771520480552/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/3092bcdad643efe2a570771520480552/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/5e04104f5fb90ce1c01e99169bf23079/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/5e04104f5fb90ce1c01e99169bf23079/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/7a67a3789d31f6971d6b8f48f315bf3a/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/7a67a3789d31f6971d6b8f48f315bf3a/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/bexultan/.gradle/caches/8.9/transforms/d9a8ce81d2e361f0bf9be8344a3adde1/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/bexultan/.gradle/caches/8.9/transforms/d9a8ce81d2e361f0bf9be8344a3adde1/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/c9b86f83aab2c1ffe931800e74b084a5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/c9b86f83aab2c1ffe931800e74b084a5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/99c99af7b555c172458f3d7780f8d7e9/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/99c99af7b555c172458f3d7780f8d7e9/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/0f1048aa84abbecfb4e2a1d643602824/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/0f1048aa84abbecfb4e2a1d643602824/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/f43c4aff34353a47d0ac413ab8e9d464/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/f43c4aff34353a47d0ac413ab8e9d464/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/ec234466249e20871700e651dedb9c19/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/ec234466249e20871700e651dedb9c19/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/6e441fdd00daa7972d3606cdd5669856/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/6e441fdd00daa7972d3606cdd5669856/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/99a0ceae145c05c6d340efb7505892b9/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/99a0ceae145c05c6d340efb7505892b9/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/a4f59f4bc29740399b252d54b0cf36c8/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/a4f59f4bc29740399b252d54b0cf36c8/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/34ccf3cd506a26fe3623f7612ff06e42/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/bexultan/.gradle/caches/8.9/transforms/34ccf3cd506a26fe3623f7612ff06e42/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/bexultan/.gradle/caches/8.9/transforms/cf530acc76df894f51205ae66a607902/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/bexultan/.gradle/caches/8.9/transforms/cf530acc76df894f51205ae66a607902/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/bexultan/.gradle/caches/8.9/transforms/ba31780ff8146adb307ade372fcc11fb/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/bexultan/.gradle/caches/8.9/transforms/ba31780ff8146adb307ade372fcc11fb/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:dagger-lint-aar:2.52] /Users/bexultan/.gradle/caches/8.9/transforms/2a2d4eba293f5b4b3c0cb0f1686f7ef5/transformed/dagger-lint-aar-2.52/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.52] /Users/bexultan/.gradle/caches/8.9/transforms/2a2d4eba293f5b4b3c0cb0f1686f7ef5/transformed/dagger-lint-aar-2.52/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/bexultan/Downloads/MovieSearchApp_SingleModule_AppContainsCoreFeature/app/src/main/AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/1d1ddf8ac2939049c69f352497776ae8/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/1d1ddf8ac2939049c69f352497776ae8/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.4] /Users/bexultan/.gradle/caches/8.9/transforms/1d1ddf8ac2939049c69f352497776ae8/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/ea7c41b784cee5e6120e37aa8988cf71/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/ea7c41b784cee5e6120e37aa8988cf71/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/ec234466249e20871700e651dedb9c19/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/bexultan/.gradle/caches/8.9/transforms/ec234466249e20871700e651dedb9c19/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/bexultan/.gradle/caches/8.9/transforms/a39328d873516938f52b5f87e8d7cf1e/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/ea7c41b784cee5e6120e37aa8988cf71/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/ea7c41b784cee5e6120e37aa8988cf71/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] /Users/bexultan/.gradle/caches/8.9/transforms/ea7c41b784cee5e6120e37aa8988cf71/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.example.moviesearch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.example.moviesearch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/bexultan/.gradle/caches/8.9/transforms/4d27e8d79df2e8a2271b28370fe91bd8/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/bexultan/.gradle/caches/8.9/transforms/363c436aa96c0d1f5dd10814258e079d/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
